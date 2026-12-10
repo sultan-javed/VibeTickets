@@ -99,6 +99,17 @@
       "director": "Lokesh Kanagaraj",
       "description": "A charismatic professor is sent to a juvenile school where he clashes with a ruthless gangster exploiting the children. A mix of mass entertainment, gripping action, and powerful performances.",
       "image": "/assets/master.jpg"
+    },
+    {
+      "id": 11,
+      "title": "SCENE",
+      "type": "Movie",
+      "language": "Tamil",
+      "date": "TBA",
+      "cast": "TBA",
+      "director": "TBA",
+      "description": "A Tamil-language film. Synopsis to be announced.",
+      "image": "/icons/ticket.gif"
     }
   ],
   "events": [
